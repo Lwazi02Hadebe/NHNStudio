@@ -1,4 +1,4 @@
-# 📸 NHN Studio - Photography Management System
+# 📸 Studio Management System
 
 <img width="100" height="100" alt="Logo" src="https://github.com/user-attachments/assets/c6c933be-4066-43ef-8c61-4822e7531b2d" />
 
